@@ -1,0 +1,5 @@
+1 admin admin@admin.com admin123 admin
+
+2 lalo lalo@gmail.com 456 cliente
+3 diego diegos@gmail.com 123 cliente
+4 sadrac sadrac@gmail.com 678 cliente

@@ -1,0 +1,11 @@
+﻿  Admin.cpp
+  AdministradorDeSesion.cpp
+  Cliente.cpp
+  Menu.cpp
+  Reservacion.cpp
+  Sistema de Reserva de Boletos de Avion.cpp
+C:\Users\A01279217\source\repos\ConsoleApplication1\ConsoleApplication1\Sistema de Reserva de Boletos de Avion\Sistema de Reserva de Boletos de Avion\Sistema de Reserva de Boletos de Avion.cpp(57,26): warning C4101: 'menu': variable local sin referencia
+  Usuario.cpp
+  Vuelo.cpp
+  Generando código...
+  Sistema de Reserva de Boletos de Avion.vcxproj -> C:\Users\A01279217\source\repos\ConsoleApplication1\ConsoleApplication1\Sistema de Reserva de Boletos de Avion\x64\Debug\Sistema de Reserva de Boletos de Avion.exe
